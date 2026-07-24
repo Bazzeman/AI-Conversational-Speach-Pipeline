@@ -1,0 +1,12 @@
+ai:
+  system_prompt: "You are a friendly animatronic character."
+  max_response_length: 50
+
+tts:
+  voice: "en"
+  speed: 150
+  pitch: 50
+
+audio:
+  input_device: default
+  output_device: default
